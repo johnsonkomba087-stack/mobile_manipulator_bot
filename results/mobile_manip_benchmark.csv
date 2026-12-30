@@ -1,0 +1,2 @@
+pick_nav_time_s,pick_nav_err_cm,onboard_cam_depth_m,arm_grasp_time_s,drop_nav_time_s,drop_nav_err_cm,total_mission_s
+8.37,5.69,0.879,11.83,22.18,5.69,58.88
