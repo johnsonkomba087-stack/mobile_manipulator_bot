@@ -1,5 +1,7 @@
 # Autonomous Mobile Manipulator (UR5e + Differential-Drive Base + RGB-D Perception)
 
+![Mobile UR5e Autonomous Pick and Deliver Demo](assets/demo.gif)
+
 An end-to-end mobile manipulation stack in **ROS 2 Lyrical** and **Gazebo (`gz sim`)**, uniting a 6-DOF **Universal Robots UR5e** arm with a 4-wheel differential-drive mobile base, front 2D LiDAR (`/scan`), and a mast-mounted RGB-D camera (`/camera/image` & `/camera/depth_image`).
 
 ## System Architecture
